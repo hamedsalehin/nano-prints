@@ -39,9 +39,9 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
         type: "website",
         images: [
           {
-            url: "https://nano-signs.com/images/fort-lauderdale/nano-signs-storefront-1600.webp",
-            width: 445,
-            height: 555,
+            url: "https://nano-signs.com/images/fort-lauderdale/nano-signs-storefront-og-1200x630.jpg",
+            width: 1200,
+            height: 630,
             alt: "Nano Signs sign shop storefront on Powerline Rd, Fort Lauderdale",
           },
         ],
@@ -109,7 +109,7 @@ export default async function LocationPage({ params }: PageProps) {
     "category": "Sign Shop",
     "description": locationData.description,
     "image": decodedCity === "fort-lauderdale"
-      ? "https://nano-signs.com/images/fort-lauderdale/nano-signs-storefront-1600.webp"
+      ? "https://nano-signs.com/images/fort-lauderdale/nano-signs-storefront-1200.webp"
       : "https://nano-signs.com/images/nano%20logo%20complete.png",
     "@id": `https://nano-signs.com/locations/${decodedCity}`,
     "url": `https://nano-signs.com/locations/${decodedCity}`,
@@ -198,8 +198,8 @@ export default async function LocationPage({ params }: PageProps) {
         <link
           rel="preload"
           as="image"
-          href="/images/fort-lauderdale/nano-signs-storefront-1600.webp"
-          imageSrcSet="/images/fort-lauderdale/nano-signs-storefront-800.webp 800w, /images/fort-lauderdale/nano-signs-storefront-1600.webp 1600w"
+          href="/images/fort-lauderdale/nano-signs-storefront-1200.webp"
+          imageSrcSet="/images/fort-lauderdale/nano-signs-storefront-800.webp 800w, /images/fort-lauderdale/nano-signs-storefront-1200.webp 1200w"
           imageSizes="(max-width: 768px) 100vw, 445px"
         />
       )}

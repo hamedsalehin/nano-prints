@@ -302,27 +302,27 @@ export function FortLauderdaleEnhancedClient() {
             {/* Right: Authentic Nano Signs Storefront Photograph (LCP) */}
             <div className="lg:col-span-5">
               <div className="relative rounded-3xl overflow-hidden border-2 border-slate-700/80 shadow-2xl bg-slate-900 group">
-                <div className="relative aspect-[445/555] max-h-[460px] w-full mx-auto">
+                <div className="relative aspect-[4/5] max-h-[460px] w-full mx-auto">
                   <picture>
                     <source
                       type="image/avif"
-                      srcSet="/images/fort-lauderdale/nano-signs-storefront-800.avif 800w, /images/fort-lauderdale/nano-signs-storefront-1600.avif 1600w"
+                      srcSet="/images/fort-lauderdale/nano-signs-storefront-800.avif 800w, /images/fort-lauderdale/nano-signs-storefront-1200.avif 1200w"
                       sizes="(max-width: 768px) 100vw, 445px"
                     />
                     <source
                       type="image/webp"
-                      srcSet="/images/fort-lauderdale/nano-signs-storefront-800.webp 800w, /images/fort-lauderdale/nano-signs-storefront-1600.webp 1600w"
+                      srcSet="/images/fort-lauderdale/nano-signs-storefront-800.webp 800w, /images/fort-lauderdale/nano-signs-storefront-1200.webp 1200w"
                       sizes="(max-width: 768px) 100vw, 445px"
                     />
                     <img
-                      src="/images/fort-lauderdale/nano-signs-storefront-1600.webp"
+                      src="/images/fort-lauderdale/nano-signs-storefront-1200.webp"
                       alt="Nano Signs sign shop storefront on Powerline Rd, Fort Lauderdale"
-                      width={445}
-                      height={555}
+                      width={1200}
+                      height={896}
                       fetchPriority="high"
                       loading="eager"
                       decoding="sync"
-                      className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                      className="w-full h-full object-cover object-[55%_center] group-hover:scale-105 transition-transform duration-500"
                     />
                   </picture>
                   <div className="absolute inset-0 bg-gradient-to-t from-slate-950 via-transparent to-transparent opacity-80" />
