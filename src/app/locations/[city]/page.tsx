@@ -109,7 +109,7 @@ export default async function LocationPage({ params }: PageProps) {
     "category": "Sign Shop",
     "description": locationData.description,
     "image": decodedCity === "fort-lauderdale"
-      ? "https://nano-signs.com/images/fort-lauderdale/nano-signs-door-1190.webp"
+      ? "https://nano-signs.com/images/fort-lauderdale/nano-signs-storefront-1200.webp"
       : "https://nano-signs.com/images/nano%20logo%20complete.png",
     "@id": `https://nano-signs.com/locations/${decodedCity}`,
     "url": `https://nano-signs.com/locations/${decodedCity}`,
@@ -198,8 +198,8 @@ export default async function LocationPage({ params }: PageProps) {
         <link
           rel="preload"
           as="image"
-          href="/images/fort-lauderdale/nano-signs-door-1190.webp"
-          imageSrcSet="/images/fort-lauderdale/nano-signs-door-800.webp 800w, /images/fort-lauderdale/nano-signs-door-1190.webp 1190w"
+          href="/images/fort-lauderdale/nano-signs-storefront-1200.webp"
+          imageSrcSet="/images/fort-lauderdale/nano-signs-storefront-800.webp 800w, /images/fort-lauderdale/nano-signs-storefront-1200.webp 1200w"
           imageSizes="(max-width: 768px) 100vw, 445px"
         />
       )}

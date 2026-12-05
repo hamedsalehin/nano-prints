@@ -297,25 +297,6 @@ export function FortLauderdaleEnhancedClient() {
                   <span>Get Directions</span>
                 </a>
               </div>
-
-              {/* Find us wide storefront photo (lazy-loaded) */}
-              <div className="pt-3 max-w-md mx-auto lg:mx-0">
-                <p className="text-[11px] font-bold uppercase tracking-wider text-slate-400 mb-1.5 font-poppins">
-                  Find us on Powerline Rd
-                </p>
-                <div className="rounded-xl overflow-hidden border border-slate-800 bg-slate-900">
-                  <img
-                    src="/images/fort-lauderdale/nano-signs-wide-1200.webp"
-                    srcSet="/images/fort-lauderdale/nano-signs-wide-800.webp 800w, /images/fort-lauderdale/nano-signs-wide-1200.webp 1200w"
-                    sizes="(max-width: 768px) 100vw, 448px"
-                    alt="Nano Signs sign shop storefront with open sign on Powerline Rd, Fort Lauderdale"
-                    width={1200}
-                    height={896}
-                    loading="lazy"
-                    className="w-full h-auto object-cover"
-                  />
-                </div>
-              </div>
             </div>
 
             {/* Right: Authentic Nano Signs Storefront Photograph (LCP) */}
@@ -325,23 +306,23 @@ export function FortLauderdaleEnhancedClient() {
                   <picture>
                     <source
                       type="image/avif"
-                      srcSet="/images/fort-lauderdale/nano-signs-door-800.avif 800w, /images/fort-lauderdale/nano-signs-door-1190.avif 1190w"
+                      srcSet="/images/fort-lauderdale/nano-signs-storefront-800.avif 800w, /images/fort-lauderdale/nano-signs-storefront-1200.avif 1200w"
                       sizes="(max-width: 768px) 100vw, 445px"
                     />
                     <source
                       type="image/webp"
-                      srcSet="/images/fort-lauderdale/nano-signs-door-800.webp 800w, /images/fort-lauderdale/nano-signs-door-1190.webp 1190w"
+                      srcSet="/images/fort-lauderdale/nano-signs-storefront-800.webp 800w, /images/fort-lauderdale/nano-signs-storefront-1200.webp 1200w"
                       sizes="(max-width: 768px) 100vw, 445px"
                     />
                     <img
-                      src="/images/fort-lauderdale/nano-signs-door-1190.webp"
-                      alt="Nano Signs sign shop door at 4567 Powerline Rd, Fort Lauderdale, listing signs, banners, flags, LED and neon"
-                      width={1190}
-                      height={1488}
+                      src="/images/fort-lauderdale/nano-signs-storefront-1200.webp"
+                      alt="Nano Signs sign shop storefront on Powerline Rd, Fort Lauderdale"
+                      width={1200}
+                      height={896}
                       fetchPriority="high"
                       loading="eager"
                       decoding="sync"
-                      className="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500"
+                      className="w-full h-full object-cover object-[55%_center] group-hover:scale-105 transition-transform duration-500"
                     />
                   </picture>
                   <div className="absolute inset-0 bg-gradient-to-t from-slate-950 via-transparent to-transparent opacity-80" />
