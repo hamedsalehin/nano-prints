@@ -230,11 +230,11 @@ export function FortLauderdaleEnhancedClient() {
               </div>
 
               <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-5xl font-black font-poppins tracking-tight leading-[1.15] text-white">
-                Fort Lauderdale Sign Company, Print Shop &amp; Custom Signage
+                Fort Lauderdale Sign Shop, Print Shop &amp; Custom Signage
               </h1>
 
-              <p className="text-base sm:text-lg text-slate-300 max-w-2xl font-normal leading-relaxed">
-                Your local sign and print shop in Fort Lauderdale &amp; Broward County for commercial signs, storefront signage, channel letters, programmable LED signs, custom neon signs, banners, and large-format printing.
+              <p className="text-base sm:text-lg text-slate-200 max-w-2xl font-medium leading-relaxed">
+                Walk-in sign shop at 4567 Powerline Rd, Fort Lauderdale. Free quote within 4 business hours.
               </p>
 
               {/* THREE CLEAR CTAs */}
@@ -270,48 +270,68 @@ export function FortLauderdaleEnhancedClient() {
                 </a>
               </div>
 
-              {/* Fast Trust Highlights */}
-              <div className="pt-4 grid grid-cols-3 gap-2 border-t border-slate-800 text-xs text-slate-400 max-w-lg mx-auto lg:mx-0">
+              {/* Compact Local Trust Block */}
+              <div className="pt-4 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 border-t border-slate-800 text-xs text-slate-300 max-w-2xl mx-auto lg:mx-0">
+                <div className="flex items-center gap-1.5 justify-center lg:justify-start">
+                  <MapPin className="w-4 h-4 text-[#ff2d78] shrink-0" />
+                  <span>4567 Powerline Rd, Fort Lauderdale, FL 33309</span>
+                </div>
                 <a
-                  href="#visit-store"
+                  href={PHONE_LINK}
                   className="flex items-center gap-1.5 justify-center lg:justify-start hover:text-[#00e5ff] transition-colors"
                 >
-                  <MapPin className="w-4 h-4 text-[#ff2d78] shrink-0" />
-                  <span className="underline decoration-slate-600 underline-offset-2">4567 Powerline Rd, Fort Lauderdale, FL</span>
+                  <Phone className="w-4 h-4 text-emerald-400 shrink-0" />
+                  <span>{PHONE_NUMBER}</span>
                 </a>
                 <div className="flex items-center gap-1.5 justify-center lg:justify-start">
-                  <CheckCircle2 className="w-4 h-4 text-emerald-400 shrink-0" />
-                  <span>Licensed &amp; Insured</span>
+                  <Clock className="w-4 h-4 text-[#00e5ff] shrink-0" />
+                  <span>Mon–Fri: 9:00 AM – 6:00 PM</span>
                 </div>
-                <div className="flex items-center gap-1.5 justify-center lg:justify-start">
-                  <CheckCircle2 className="w-4 h-4 text-emerald-400 shrink-0" />
-                  <span>In-House FL Fabrication</span>
-                </div>
+                <a
+                  href="https://maps.google.com/?q=4567+Powerline+Rd,+Fort+Lauderdale,+FL+33309"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="flex items-center gap-1.5 justify-center lg:justify-start text-[#00e5ff] font-bold hover:underline"
+                >
+                  <ExternalLink className="w-3.5 h-3.5 shrink-0" />
+                  <span>Get Directions</span>
+                </a>
               </div>
             </div>
 
-            {/* Right: Authentic Nano Signs Project Photograph */}
+            {/* Right: Authentic Nano Signs Storefront Photograph (LCP) */}
             <div className="lg:col-span-5">
               <div className="relative rounded-3xl overflow-hidden border-2 border-slate-700/80 shadow-2xl bg-slate-900 group">
-                <div className="relative aspect-[4/3] w-full">
-                  <Image
-                    src="/images/fort-lauderdale/hero-channel-letters-install.jpg"
-                    alt="Nano Signs technicians installing custom 3D channel letters on a commercial storefront in Fort Lauderdale, FL"
-                    fill
-                    priority
-                    sizes="(max-width: 768px) 100vw, 500px"
-                    className="object-cover group-hover:scale-105 transition-transform duration-500"
-                  />
+                <div className="relative aspect-[445/555] max-h-[460px] w-full mx-auto">
+                  <picture>
+                    <source
+                      type="image/avif"
+                      srcSet="/images/fort-lauderdale/nano-signs-storefront-800.avif 800w, /images/fort-lauderdale/nano-signs-storefront-1600.avif 1600w"
+                      sizes="(max-width: 768px) 100vw, 445px"
+                    />
+                    <source
+                      type="image/webp"
+                      srcSet="/images/fort-lauderdale/nano-signs-storefront-800.webp 800w, /images/fort-lauderdale/nano-signs-storefront-1600.webp 1600w"
+                      sizes="(max-width: 768px) 100vw, 445px"
+                    />
+                    <img
+                      src="/images/fort-lauderdale/nano-signs-storefront-1600.webp"
+                      alt="Nano Signs sign shop storefront on Powerline Rd, Fort Lauderdale"
+                      width={445}
+                      height={555}
+                      fetchPriority="high"
+                      loading="eager"
+                      decoding="sync"
+                      className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                    />
+                  </picture>
                   <div className="absolute inset-0 bg-gradient-to-t from-slate-950 via-transparent to-transparent opacity-80" />
                   <div className="absolute bottom-4 left-4 right-4 text-white">
                     <span className="inline-block bg-[#ff2d78] text-white text-[10px] font-black uppercase tracking-widest px-2.5 py-1 rounded-md font-poppins mb-1.5">
-                      Actual Completed Project
+                      Walk-In Sign Shop
                     </span>
                     <p className="text-xs sm:text-sm font-bold font-poppins text-white leading-tight">
-                      Custom 3D Channel Letters &amp; Illuminated Facade – Fort Lauderdale, FL
-                    </p>
-                    <p className="text-[11px] text-slate-300 mt-0.5">
-                      Engineered &amp; fabricated in our local Powerline Rd facility
+                      Nano Signs Storefront – 4567 Powerline Rd, Fort Lauderdale, FL
                     </p>
                   </div>
                 </div>
@@ -631,6 +651,7 @@ export function FortLauderdaleEnhancedClient() {
                     src={photo.src}
                     alt={photo.title}
                     fill
+                    loading="lazy"
                     sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 25vw"
                     className="object-cover group-hover:scale-105 transition-transform duration-300"
                   />
@@ -641,6 +662,31 @@ export function FortLauderdaleEnhancedClient() {
                 </div>
               </div>
             ))}
+          </div>
+
+          {/* Recent Project Showcase (moved from hero, lazy-loaded) */}
+          <div className="mt-10 rounded-2xl border border-slate-200 bg-white p-5 sm:p-6 shadow-xs flex flex-col md:flex-row items-center gap-6">
+            <div className="relative w-full md:w-72 aspect-[4/3] shrink-0 overflow-hidden rounded-xl bg-slate-100">
+              <Image
+                src="/images/fort-lauderdale/hero-channel-letters-install.jpg"
+                alt="Recent project: Nano Signs technicians installing custom 3D channel letters on a commercial storefront in Fort Lauderdale, FL"
+                fill
+                loading="lazy"
+                sizes="(max-width: 768px) 100vw, 288px"
+                className="object-cover"
+              />
+            </div>
+            <div className="space-y-2 text-center md:text-left">
+              <span className="inline-block bg-[#ff2d78]/10 text-[#ff2d78] text-[10px] font-black uppercase tracking-widest px-2.5 py-1 rounded-md font-poppins">
+                Recent Project
+              </span>
+              <h4 className="text-lg sm:text-xl font-black font-poppins text-slate-900">
+                Custom 3D Channel Letters &amp; Illuminated Storefront – Fort Lauderdale, FL
+              </h4>
+              <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
+                Engineered, fabricated, and installed by our local Powerline Rd team for maximum day-and-night street visibility.
+              </p>
+            </div>
           </div>
         </div>
       </section>

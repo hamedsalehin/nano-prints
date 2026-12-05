@@ -1,10 +1,28 @@
 "use client";
 
-import { useState } from "react";
+import { useState, useEffect } from "react";
+import { usePathname } from "next/navigation";
 import { MessageCircle, X } from "lucide-react";
 
 export function ChatWidget() {
+  const pathname = usePathname();
+  const isFortLauderdale = pathname === "/locations/fort-lauderdale";
+  const [ready, setReady] = useState(!isFortLauderdale);
   const [isOpen, setIsOpen] = useState(false);
+
+  useEffect(() => {
+    if (!isFortLauderdale || ready) return;
+    const activate = () => setReady(true);
+    const events = ["pointerdown", "keydown", "scroll", "touchstart"] as const;
+    events.forEach((ev) => window.addEventListener(ev, activate, { once: true, passive: true }));
+    const timer = window.setTimeout(activate, 3500);
+    return () => {
+      events.forEach((ev) => window.removeEventListener(ev, activate));
+      window.clearTimeout(timer);
+    };
+  }, [isFortLauderdale, ready]);
+
+  if (!ready) return null;
 
   const toggleOpen = () => setIsOpen(!isOpen);
 

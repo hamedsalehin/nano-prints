@@ -6,6 +6,9 @@ import { supabase } from "@/lib/supabaseClient";
 import { usePathname } from "next/navigation";
 
 export function PromotionalModal() {
+  const pathname = usePathname();
+  const isFortLauderdale = pathname === "/locations/fort-lauderdale";
+  const [ready, setReady] = useState(!isFortLauderdale);
   const [isOpen, setIsOpen] = useState(false);
   const [isMinimized, setIsMinimized] = useState(false);
   const [email, setEmail] = useState("");
@@ -15,6 +18,19 @@ export function PromotionalModal() {
   const [showBusinessTooltip, setShowBusinessTooltip] = useState(false);
 
   useEffect(() => {
+    if (!isFortLauderdale || ready) return;
+    const activate = () => setReady(true);
+    const events = ["pointerdown", "keydown", "scroll", "touchstart"] as const;
+    events.forEach((ev) => window.addEventListener(ev, activate, { once: true, passive: true }));
+    const timer = window.setTimeout(activate, 3500);
+    return () => {
+      events.forEach((ev) => window.removeEventListener(ev, activate));
+      window.clearTimeout(timer);
+    };
+  }, [isFortLauderdale, ready]);
+
+  useEffect(() => {
+    if (!ready) return;
     try {
       // 1. Check if discount has already been claimed or if modal was previously dismissed
       const claimed = localStorage.getItem("nano_promo_claimed") === "true";
@@ -123,8 +139,7 @@ export function PromotionalModal() {
     setIsOpen(true);
   };
 
-  const pathname = usePathname();
-  if (pathname === "/design" || pathname?.startsWith("/PrintDesignExperience")) {
+  if (!ready || pathname === "/design" || pathname?.startsWith("/PrintDesignExperience")) {
     return null;
   }
 

@@ -18,6 +18,29 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
 
   if (!locationData) return {};
 
+  if (decodedCity === "fort-lauderdale") {
+    const flTitle = "Fort Lauderdale Sign Shop & Print Shop | Nano Signs";
+    const flDesc = "Walk-in sign shop on Powerline Rd, Fort Lauderdale. Custom signs, banners, flags, LED displays & neon signs. Fast turnaround. Call (305) 967-1005 or get a free quote.";
+    return {
+      title: flTitle,
+      description: flDesc,
+      alternates: {
+        canonical: "https://nano-signs.com/locations/fort-lauderdale",
+        languages: {
+          en: "https://nano-signs.com/locations/fort-lauderdale",
+          es: "https://nano-signs.com/es/ubicaciones/fort-lauderdale",
+          "x-default": "https://nano-signs.com/locations/fort-lauderdale",
+        },
+      },
+      openGraph: {
+        title: flTitle,
+        description: flDesc,
+        url: "https://nano-signs.com/locations/fort-lauderdale",
+        type: "website",
+      },
+    };
+  }
+
   const rawTitle = locationData.metaTitle && locationData.metaTitle.length <= 60
     ? locationData.metaTitle
     : `${locationData.title} | Nano Signs`;
@@ -77,7 +100,9 @@ export default async function LocationPage({ params }: PageProps) {
     "alternateName": "Nano Signs Fort Lauderdale & Oakland Park",
     "category": "Sign Shop",
     "description": locationData.description,
-    "image": "https://nano-signs.com/images/nano%20logo%20complete.png",
+    "image": decodedCity === "fort-lauderdale"
+      ? "https://nano-signs.com/images/fort-lauderdale/nano-signs-storefront-1600.webp"
+      : "https://nano-signs.com/images/nano%20logo%20complete.png",
     "@id": `https://nano-signs.com/locations/${decodedCity}`,
     "url": `https://nano-signs.com/locations/${decodedCity}`,
     "telephone": "(305) 967-1005",
@@ -161,6 +186,15 @@ export default async function LocationPage({ params }: PageProps) {
 
   return (
     <main className="min-h-screen bg-white">
+      {decodedCity === "fort-lauderdale" && (
+        <link
+          rel="preload"
+          as="image"
+          href="/images/fort-lauderdale/nano-signs-storefront-1600.webp"
+          imageSrcSet="/images/fort-lauderdale/nano-signs-storefront-800.webp 800w, /images/fort-lauderdale/nano-signs-storefront-1600.webp 1600w"
+          imageSizes="(max-width: 768px) 100vw, 445px"
+        />
+      )}
       <Header />
 
       {/* Schema Markup: Single Clean LocalBusiness + Breadcrumb + FAQ */}
