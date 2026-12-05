@@ -306,19 +306,19 @@ export function FortLauderdaleEnhancedClient() {
                   <picture>
                     <source
                       type="image/avif"
-                      srcSet="/images/fort-lauderdale/nano-signs-storefront-800.avif 800w, /images/fort-lauderdale/nano-signs-storefront-1200.avif 1200w"
+                      srcSet="/images/fort-lauderdale/nano-signs-door-800.avif 800w, /images/fort-lauderdale/nano-signs-door-1190.avif 1190w"
                       sizes="(max-width: 768px) 100vw, 445px"
                     />
                     <source
                       type="image/webp"
-                      srcSet="/images/fort-lauderdale/nano-signs-storefront-800.webp 800w, /images/fort-lauderdale/nano-signs-storefront-1200.webp 1200w"
+                      srcSet="/images/fort-lauderdale/nano-signs-door-800.webp 800w, /images/fort-lauderdale/nano-signs-door-1190.webp 1190w"
                       sizes="(max-width: 768px) 100vw, 445px"
                     />
                     <img
-                      src="/images/fort-lauderdale/nano-signs-storefront-1200.webp"
+                      src="/images/fort-lauderdale/nano-signs-door-1190.webp"
                       alt="Nano Signs sign shop storefront on Powerline Rd, Fort Lauderdale"
-                      width={1200}
-                      height={896}
+                      width={1190}
+                      height={1488}
                       fetchPriority="high"
                       loading="eager"
                       decoding="sync"
