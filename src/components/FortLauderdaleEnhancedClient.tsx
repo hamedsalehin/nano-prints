@@ -211,7 +211,7 @@ export function FortLauderdaleEnhancedClient() {
 
   const MAPS_URL = "https://maps.google.com/?q=Nano+Signs+4567+Powerline+Rd+Fort+Lauderdale+FL+33309";
   const PHONE_NUMBER = "(305) 967-1005";
-  const PHONE_LINK = "tel:3059671005";
+  const PHONE_LINK = "tel:+13059671005";
 
   return (
     <div className="bg-white text-slate-900 font-opensans">
@@ -485,6 +485,7 @@ export function FortLauderdaleEnhancedClient() {
                       src={prod.image}
                       alt={`${prod.name} available at Nano Signs Fort Lauderdale FL`}
                       fill
+                      loading="lazy"
                       sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 25vw"
                       className="object-cover group-hover:scale-105 transition-transform duration-300"
                     />
@@ -817,6 +818,7 @@ export function FortLauderdaleEnhancedClient() {
                     src={srv.image}
                     alt={`${srv.title} by Nano Signs Fort Lauderdale FL`}
                     fill
+                    loading="lazy"
                     sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
                     className="object-cover group-hover:scale-105 transition-transform duration-500"
                   />

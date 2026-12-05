@@ -37,6 +37,14 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
         description: flDesc,
         url: "https://nano-signs.com/locations/fort-lauderdale",
         type: "website",
+        images: [
+          {
+            url: "https://nano-signs.com/images/fort-lauderdale/nano-signs-storefront-1600.webp",
+            width: 445,
+            height: 555,
+            alt: "Nano Signs sign shop storefront on Powerline Rd, Fort Lauderdale",
+          },
+        ],
       },
     };
   }
