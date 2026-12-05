@@ -22,10 +22,8 @@ export function PromotionalModal() {
     const activate = () => setReady(true);
     const events = ["pointerdown", "keydown", "scroll", "touchstart"] as const;
     events.forEach((ev) => window.addEventListener(ev, activate, { once: true, passive: true }));
-    const timer = window.setTimeout(activate, 3500);
     return () => {
       events.forEach((ev) => window.removeEventListener(ev, activate));
-      window.clearTimeout(timer);
     };
   }, [isFortLauderdale, ready]);
 
