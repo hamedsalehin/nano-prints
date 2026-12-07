@@ -360,10 +360,10 @@ export default function ContactUsPage() {
                       Business Hours
                     </h4>
                     <p className="text-sm font-bold text-slate-700">
-                      Mon - Fri: 9:00 AM - 6:00 PM
+                      Mon - Sat: 10:00 AM - 7:00 PM
                     </p>
                     <p className="text-xs text-slate-500 font-semibold mt-0.5">
-                      Sat: 10:00 AM - 4:00 PM | Sun: Closed
+                      Sun: 11:00 AM - 5:00 PM
                     </p>
                   </div>
                 </div>

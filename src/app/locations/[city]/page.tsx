@@ -131,9 +131,15 @@ export default async function LocationPage({ params }: PageProps) {
     "openingHoursSpecification": [
       {
         "@type": "OpeningHoursSpecification",
-        "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
-        "opens": "09:00",
-        "closes": "18:00"
+        "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
+        "opens": "10:00",
+        "closes": "19:00"
+      },
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Sunday"],
+        "opens": "11:00",
+        "closes": "17:00"
       }
     ],
     "areaServed": [
@@ -309,7 +315,7 @@ export default async function LocationPage({ params }: PageProps) {
                     <strong>Nano Signs</strong><br />
                     4567 Powerline Rd<br />
                     Fort Lauderdale, FL 33309<br /><br />
-                    <strong>Hours:</strong> Monday – Friday: 9:00 AM – 6:00 PM<br />
+                    <strong>Hours:</strong> Monday – Saturday: 10:00 AM – 7:00 PM | Sunday: 11:00 AM – 5:00 PM<br />
                     <strong>Direct Phone:</strong>{" "}
                     <a href="tel:3059671005" className="text-[#ff2d78] font-bold hover:underline">
                       (305) 967-1005

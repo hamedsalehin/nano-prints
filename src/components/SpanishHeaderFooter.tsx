@@ -158,7 +158,7 @@ export function SpanishFooter() {
               <a href="tel:305-967-1005" className="hover:text-white font-bold text-white text-base">(305) 967-1005</a>
             </p>
             <p className="text-xs text-slate-400">
-              Lunes a Viernes: 9:00 AM – 6:00 PM<br />
+              Lunes a Sábado: 10:00 AM – 7:00 PM | Domingo: 11:00 AM – 5:00 PM<br />
               Entregas y envíos en 24 a 48 horas disponibles.
             </p>
             <div className="pt-2">

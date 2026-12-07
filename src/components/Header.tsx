@@ -11,6 +11,7 @@ import {
   MessageCircle,
   HelpCircle,
   Package,
+  Briefcase,
   Menu,
   X,
   ChevronDown,
@@ -138,6 +139,14 @@ export function Header() {
           >
             <Package className="w-4 h-4" />
             <span>Signs Supply</span>
+          </Link>
+          <Link
+            href="/careers"
+            className="flex items-center gap-1.5 hover:text-[#ff2d78] transition-colors duration-200 font-semibold"
+            aria-label="Careers"
+          >
+            <Briefcase className="w-4 h-4" />
+            <span className="hidden sm:inline">Careers</span>
           </Link>
           <Link
             href="/PrintDesignExperience/Load"

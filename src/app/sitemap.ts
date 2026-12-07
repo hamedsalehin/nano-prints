@@ -85,6 +85,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: "monthly",
       priority: 0.7,
     },
+    {
+      url: `${baseUrl}/careers`,
+      lastModified: getFileMtime("src/app/careers/page.tsx"),
+      changeFrequency: "weekly",
+      priority: 0.7,
+    },
     // Spanish Section (/es)
     {
       url: `${baseUrl}/es`,

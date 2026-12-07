@@ -285,7 +285,7 @@ export function FortLauderdaleEnhancedClient() {
                 </a>
                 <div className="flex items-center gap-1.5 justify-center lg:justify-start">
                   <Clock className="w-4 h-4 text-[#00e5ff] shrink-0" />
-                  <span>Mon–Fri: 9:00 AM – 6:00 PM</span>
+                  <span>Mon–Sat: 10:00 AM – 7:00 PM | Sun: 11:00 AM – 5:00 PM</span>
                 </div>
                 <a
                   href="https://maps.google.com/?q=4567+Powerline+Rd,+Fort+Lauderdale,+FL+33309"
@@ -735,7 +735,7 @@ export function FortLauderdaleEnhancedClient() {
                   <Clock className="w-5 h-5 text-amber-400 shrink-0 mt-0.5" />
                   <div>
                     <span className="text-xs text-slate-400 block font-semibold">Operating Hours</span>
-                    <span className="text-slate-200">Monday – Friday: 9:00 AM – 6:00 PM</span><br />
+                    <span className="text-slate-200">Monday – Saturday: 10:00 AM – 7:00 PM | Sunday: 11:00 AM – 5:00 PM</span><br />
                     <span className="text-xs text-slate-400">Saturday: By Appointment • Sunday: Closed</span>
                   </div>
                 </div>
