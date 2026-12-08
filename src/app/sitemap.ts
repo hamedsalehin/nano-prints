@@ -91,6 +91,30 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: "weekly",
       priority: 0.7,
     },
+    {
+      url: `${baseUrl}/careers/printing-signage-sales-representative`,
+      lastModified: getFileMtime("src/app/careers/[slug]/page.tsx"),
+      changeFrequency: "weekly",
+      priority: 0.7,
+    },
+    {
+      url: `${baseUrl}/careers/sign-print-production-specialist`,
+      lastModified: getFileMtime("src/app/careers/[slug]/page.tsx"),
+      changeFrequency: "weekly",
+      priority: 0.7,
+    },
+    {
+      url: `${baseUrl}/careers/sign-installer`,
+      lastModified: getFileMtime("src/app/careers/[slug]/page.tsx"),
+      changeFrequency: "weekly",
+      priority: 0.7,
+    },
+    {
+      url: `${baseUrl}/careers/independent-sales-agent`,
+      lastModified: getFileMtime("src/app/careers/[slug]/page.tsx"),
+      changeFrequency: "weekly",
+      priority: 0.7,
+    },
     // Spanish Section (/es)
     {
       url: `${baseUrl}/es`,

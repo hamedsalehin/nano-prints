@@ -1,6 +1,7 @@
 "use client";
 
 import React, { useState } from "react";
+import Link from "next/link";
 import {
   Briefcase,
   MapPin,
@@ -31,6 +32,7 @@ const COPY = {
     positions: [
       {
         id: "sales-rep",
+        slug: "printing-signage-sales-representative",
         tabIndex: 1,
         badge: "Full-Time / Part-Time",
         title: "Printing & Signage Sales Representative",
@@ -46,6 +48,7 @@ const COPY = {
       },
       {
         id: "independent-agent",
+        slug: "independent-sales-agent",
         tabIndex: 2,
         badge: "1099 / Commission-Only Partner",
         title: "Independent Sales Agent",
@@ -61,6 +64,7 @@ const COPY = {
       },
       {
         id: "print-production",
+        slug: "sign-print-production-specialist",
         tabIndex: 3,
         badge: "Experienced — On-Site",
         title: "Sign & Print Production Specialist",
@@ -76,6 +80,7 @@ const COPY = {
       },
       {
         id: "sign-installer",
+        slug: "sign-installer",
         tabIndex: 4,
         badge: "Field Installation Technician",
         title: "Sign Installer",
@@ -163,6 +168,7 @@ const COPY = {
     positions: [
       {
         id: "sales-rep",
+        slug: "printing-signage-sales-representative",
         tabIndex: 1,
         badge: "Tiempo Completo / Medio Tiempo",
         title: "Representante de Ventas de Impresión y Letreros",
@@ -178,6 +184,7 @@ const COPY = {
       },
       {
         id: "independent-agent",
+        slug: "independent-sales-agent",
         tabIndex: 2,
         badge: "Socio 1099 / Solo Comisión",
         title: "Agente de Ventas Independiente",
@@ -193,6 +200,7 @@ const COPY = {
       },
       {
         id: "print-production",
+        slug: "sign-print-production-specialist",
         tabIndex: 3,
         badge: "Con Experiencia — Presencial",
         title: "Especialista en Producción de Letreros e Impresión",
@@ -208,6 +216,7 @@ const COPY = {
       },
       {
         id: "sign-installer",
+        slug: "sign-installer",
         tabIndex: 4,
         badge: "Técnico de Instalación en Campo",
         title: "Instalador de Letreros (Sign Installer)",
@@ -479,13 +488,14 @@ export function CareersClient() {
                   ))}
                 </ul>
               </div>
-              <a
-                href="#apply-form"
-                onClick={() => setPosition(pos.value)}
-                className="inline-flex items-center justify-center w-full py-3 rounded-xl bg-slate-950 hover:bg-[#ff2d78] text-white font-bold text-sm font-poppins transition-colors"
-              >
-                {t.applyNow} →
-              </a>
+              <div className="flex gap-2.5">
+                <Link
+                  href={`/careers/${pos.slug}`}
+                  className="flex-1 inline-flex items-center justify-center py-3 rounded-xl bg-slate-950 hover:bg-[#ff2d78] text-white font-bold text-sm font-poppins transition-colors"
+                >
+                  {lang === "es" ? "Ver Vacante y Aplicar →" : "View Role & Apply →"}
+                </Link>
+              </div>
             </div>
           ))}
         </div>
